@@ -1,4 +1,4 @@
-;;; tao-yang-theme.el --- A light golden mean grayscale color theme.
+;;; tao-yang-theme.el --- A light golden mean grayscale color theme. -*- lexical-binding: nil -*-
 
 ;; Copyright © 2014 2015 2016 2017 Peter Kosov  <11111000000@email.com>
 

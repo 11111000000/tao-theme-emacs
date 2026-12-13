@@ -1,4 +1,4 @@
-;;; tao-yin-theme.el --- A dark uncoloured color theme.
+;;; tao-yin-theme.el --- A dark uncoloured color theme. -*- lexical-binding: nil -*-
 
 ;; Copyright © 2014 2015 2016 2017 Peter Kosov  <11111000000@email.com>
 
